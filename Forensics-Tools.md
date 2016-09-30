@@ -15,7 +15,7 @@ This will write the output of the command run in the text file. The template for
 
 _Command | (netcat executable) (IP address of forensic workstation) 2222_
 
-2. Netstat
+**2. Netstat**
 
 Netstat is a command-line network utility tool that displays network connections for TCP , routing tables, and a number of network interfaces.
 
@@ -38,7 +38,7 @@ fport requires no arguments and can be run just by using the command:
 _fport_
 It will then give you all the information listed above.
 
-4. Pstools
+**4. Pstools**
 
 Pstools is a group of tools that are all used to collect different digital forensics data. These tools require no download and are able to be executed if the correct files are on the computer.
 
@@ -51,7 +51,7 @@ Pslist – lists the running procceses
 PsService – lists running services
 Psfile – checks for open files
 
-5. Wireshark
+**5. Wireshark**
 
 Wireshark is an opensource packet analyser that will allow you to see the communication and packets that are being sent and received on the network.
 
