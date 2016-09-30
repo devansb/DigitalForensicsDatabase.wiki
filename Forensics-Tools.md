@@ -46,10 +46,14 @@ Pstools I would consider to eb another mandatory tool for a gatherer of forensic
 
 Usage:
 The following is a list of command in order to run certain tools in Pstools:
-PsLoggedOn – returns user that are currently logged onto machine
-Pslist – lists the running procceses
-PsService – lists running services
-Psfile – checks for open files
+
+_PsLoggedOn_ – returns user that are currently logged onto machine
+
+_Pslist_ – lists the running procceses
+
+_PsService_ – lists running services
+
+_Psfile_ – checks for open files
 
 **5. Wireshark**
 
